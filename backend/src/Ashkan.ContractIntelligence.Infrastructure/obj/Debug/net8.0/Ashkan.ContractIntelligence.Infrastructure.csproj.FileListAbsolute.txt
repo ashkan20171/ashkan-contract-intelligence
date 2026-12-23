@@ -1,0 +1,15 @@
+E:\project\react\ashkan-contract-intelligence\backend\src\Ashkan.ContractIntelligence.Infrastructure\bin\Debug\net8.0\Ashkan.ContractIntelligence.Infrastructure.deps.json
+E:\project\react\ashkan-contract-intelligence\backend\src\Ashkan.ContractIntelligence.Infrastructure\bin\Debug\net8.0\Ashkan.ContractIntelligence.Infrastructure.dll
+E:\project\react\ashkan-contract-intelligence\backend\src\Ashkan.ContractIntelligence.Infrastructure\bin\Debug\net8.0\Ashkan.ContractIntelligence.Infrastructure.pdb
+E:\project\react\ashkan-contract-intelligence\backend\src\Ashkan.ContractIntelligence.Infrastructure\bin\Debug\net8.0\Ashkan.ContractIntelligence.Domain.dll
+E:\project\react\ashkan-contract-intelligence\backend\src\Ashkan.ContractIntelligence.Infrastructure\bin\Debug\net8.0\Ashkan.ContractIntelligence.Domain.pdb
+E:\project\react\ashkan-contract-intelligence\backend\src\Ashkan.ContractIntelligence.Infrastructure\obj\Debug\net8.0\Ashkan.ContractIntelligence.Infrastructure.csproj.AssemblyReference.cache
+E:\project\react\ashkan-contract-intelligence\backend\src\Ashkan.ContractIntelligence.Infrastructure\obj\Debug\net8.0\Ashkan.ContractIntelligence.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\project\react\ashkan-contract-intelligence\backend\src\Ashkan.ContractIntelligence.Infrastructure\obj\Debug\net8.0\Ashkan.ContractIntelligence.Infrastructure.AssemblyInfoInputs.cache
+E:\project\react\ashkan-contract-intelligence\backend\src\Ashkan.ContractIntelligence.Infrastructure\obj\Debug\net8.0\Ashkan.ContractIntelligence.Infrastructure.AssemblyInfo.cs
+E:\project\react\ashkan-contract-intelligence\backend\src\Ashkan.ContractIntelligence.Infrastructure\obj\Debug\net8.0\Ashkan.ContractIntelligence.Infrastructure.csproj.CoreCompileInputs.cache
+E:\project\react\ashkan-contract-intelligence\backend\src\Ashkan.ContractIntelligence.Infrastructure\obj\Debug\net8.0\Ashkan.C.41DA971B.Up2Date
+E:\project\react\ashkan-contract-intelligence\backend\src\Ashkan.ContractIntelligence.Infrastructure\obj\Debug\net8.0\Ashkan.ContractIntelligence.Infrastructure.dll
+E:\project\react\ashkan-contract-intelligence\backend\src\Ashkan.ContractIntelligence.Infrastructure\obj\Debug\net8.0\refint\Ashkan.ContractIntelligence.Infrastructure.dll
+E:\project\react\ashkan-contract-intelligence\backend\src\Ashkan.ContractIntelligence.Infrastructure\obj\Debug\net8.0\Ashkan.ContractIntelligence.Infrastructure.pdb
+E:\project\react\ashkan-contract-intelligence\backend\src\Ashkan.ContractIntelligence.Infrastructure\obj\Debug\net8.0\ref\Ashkan.ContractIntelligence.Infrastructure.dll

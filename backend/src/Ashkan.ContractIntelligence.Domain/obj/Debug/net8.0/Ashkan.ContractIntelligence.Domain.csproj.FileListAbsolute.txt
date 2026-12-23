@@ -1,0 +1,12 @@
+E:\project\react\ashkan-contract-intelligence\backend\src\Ashkan.ContractIntelligence.Domain\bin\Debug\net8.0\Ashkan.ContractIntelligence.Domain.deps.json
+E:\project\react\ashkan-contract-intelligence\backend\src\Ashkan.ContractIntelligence.Domain\bin\Debug\net8.0\Ashkan.ContractIntelligence.Domain.dll
+E:\project\react\ashkan-contract-intelligence\backend\src\Ashkan.ContractIntelligence.Domain\bin\Debug\net8.0\Ashkan.ContractIntelligence.Domain.pdb
+E:\project\react\ashkan-contract-intelligence\backend\src\Ashkan.ContractIntelligence.Domain\obj\Debug\net8.0\Ashkan.ContractIntelligence.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\project\react\ashkan-contract-intelligence\backend\src\Ashkan.ContractIntelligence.Domain\obj\Debug\net8.0\Ashkan.ContractIntelligence.Domain.AssemblyInfoInputs.cache
+E:\project\react\ashkan-contract-intelligence\backend\src\Ashkan.ContractIntelligence.Domain\obj\Debug\net8.0\Ashkan.ContractIntelligence.Domain.AssemblyInfo.cs
+E:\project\react\ashkan-contract-intelligence\backend\src\Ashkan.ContractIntelligence.Domain\obj\Debug\net8.0\Ashkan.ContractIntelligence.Domain.csproj.CoreCompileInputs.cache
+E:\project\react\ashkan-contract-intelligence\backend\src\Ashkan.ContractIntelligence.Domain\obj\Debug\net8.0\Ashkan.ContractIntelligence.Domain.dll
+E:\project\react\ashkan-contract-intelligence\backend\src\Ashkan.ContractIntelligence.Domain\obj\Debug\net8.0\refint\Ashkan.ContractIntelligence.Domain.dll
+E:\project\react\ashkan-contract-intelligence\backend\src\Ashkan.ContractIntelligence.Domain\obj\Debug\net8.0\Ashkan.ContractIntelligence.Domain.pdb
+E:\project\react\ashkan-contract-intelligence\backend\src\Ashkan.ContractIntelligence.Domain\obj\Debug\net8.0\ref\Ashkan.ContractIntelligence.Domain.dll
+E:\project\react\ashkan-contract-intelligence\backend\src\Ashkan.ContractIntelligence.Domain\obj\Debug\net8.0\Ashkan.C.8807E050.Up2Date
